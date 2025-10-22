@@ -1,0 +1,28 @@
+# Gradle files
+.gradle
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# IDE files
+.idea
+*.iml
+.DS_Store
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (if you use them)
+google-services.json
+.kotlin
+# Captures and profiling data
+*.hprof
+*.snapshot
+captures/
+.cxx/
+
+# Misc
+.DS_Store
+/captures
